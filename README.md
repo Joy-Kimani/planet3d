@@ -1,2 +1,15 @@
-# planet3d
-A beginner-friendly 3D space visualization built with Three.js, featuring an animated rotating planet, orbital ring, dynamic lighting, and a starfield background. Created as a hands-on project to explore 3D graphics, geometry, materials, lighting, and animation using Three.js.
+# 3D Floating Planet
+
+An interactive 3D space scene built with Three.js.
+
+This project explores the fundamentals of 3D web development
+through a floating planet surrounded by an orbital ring and
+a star-filled background.
+
+## Learning Objectives
+
+- Understanding Three.js scenes and cameras.
+- Working with 3D geometries and materials.
+- Exploring lighting and rendering.
+- Creating simple 3D animations.
+- Understanding the fundamentals of WebGL.
